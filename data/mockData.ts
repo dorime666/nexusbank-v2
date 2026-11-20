@@ -25,7 +25,7 @@ export const accountsData: Record<string, UserProfile> = {
     expensesToday: 0.00,
     currencySymbol: "$",
     accountType: "Available Checking Account",
-    showWarningTicker: false,
+    showWarningTicker: true,
     transactions: [
       {
         id: "tx-101",
