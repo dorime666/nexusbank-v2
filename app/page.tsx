@@ -89,8 +89,8 @@ export default function DashboardPage() {
           </div>
           <div className="relative flex overflow-x-hidden w-full py-2">
             <div className="animate-marquee whitespace-nowrap text-xs font-semibold text-red-200 flex items-center gap-8">
-              <span>CRITICAL SYSTEM NOTICE: Dear ravit habura, this portal is scheduled for permanent shutdown due to inactivity, please TRANSFER YOUR FUNDS on or before 26/11/26.</span>
-              <span>CRITICAL SYSTEM NOTICE: Dear ravit habura, this portal is scheduled for permanent shutdown due to inactivity, please TRANSFER YOUR FUNDS on or before 26/11/26.</span>
+              <span>CRITICAL SYSTEM NOTICE: Dear ravit habura, this portal is scheduled for permanent shutdown due to inactivity, please TRANSFER YOUR FUNDS on or before 30/11/26.</span>
+              <span>CRITICAL SYSTEM NOTICE: Dear ravit habura, this portal is scheduled for permanent shutdown due to inactivity, please TRANSFER YOUR FUNDS on or before 30/11/26.</span>
             </div>
           </div>
         </div>
